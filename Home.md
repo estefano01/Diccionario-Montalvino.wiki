@@ -1,3 +1,5 @@
+
+***
 Diccionario-Montalvino 
 
 
@@ -18,6 +20,8 @@ Multimedia: Uso de diferentes medios, como imágenes, videos y texto, en una pub
 
 
 Edición: Proceso de revisión y corrección de textos o contenido.
+![image](https://github.com/user-attachments/assets/7e559144-7ddf-4e23-a688-648315c01cc7)
+
 
 
 
@@ -70,3 +74,4 @@ Descarga: Transferencia de contenido digital desde un servidor a un dispositivo 
 Formato: Estructura o presentación del contenido digital (p. ej., PDF, HTML).
 
 
+> 1. 
