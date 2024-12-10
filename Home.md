@@ -4,8 +4,7 @@ Diccionario-Montalvino
 Artículo: Texto informativo o de opinión que forma parte de una publicación periódica.
 
 
-Diseño: Planificación visual y estética de los elementos de una revista.
-                    ![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRUVtOjaM10F_BBwhPVnScGaQ9APhZ7DVl3NA&s)
+Diseño: Planificación visual y estética de los elementos de una revista. ![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRUVtOjaM10F_BBwhPVnScGaQ9APhZ7DVl3NA&s)
 
 
 
