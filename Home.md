@@ -6,21 +6,24 @@ Diccionario-Montalvino
 Artículo: Texto informativo o de opinión que forma parte de una publicación periódica.
 
 
+
+
 Diseño: Planificación visual y estética de los elementos de una revista. 
-![articulo](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRUVtOjaM10F_BBwhPVnScGaQ9APhZ7DVl3NA&s)
+
 
 
 
 
 
 Multimedia: Uso de diferentes medios, como imágenes, videos y texto, en una publicación.
-![multimedia](https://ravalsoluciones.com/wp-content/uploads/2023/09/periodismo-digital-ravalsoluciones.jpg?w=1024)
+![image](https://github.com/user-attachments/assets/bf4d8ef4-4343-4fbe-9373-8bd6ea2ed8e1)
+
 
 
 
 
 Edición: Proceso de revisión y corrección de textos o contenido.
-![image](https://github.com/user-attachments/assets/7e559144-7ddf-4e23-a688-648315c01cc7)
+
 
 
 
