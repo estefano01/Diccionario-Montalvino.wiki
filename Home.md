@@ -9,6 +9,8 @@ Diseño: Planificación visual y estética de los elementos de una revista.
 
 
 
+
+
 Multimedia: Uso de diferentes medios, como imágenes, videos y texto, en una publicación.
 
 
