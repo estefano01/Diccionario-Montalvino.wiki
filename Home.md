@@ -8,13 +8,17 @@ Diseño: Planificación visual y estética de los elementos de una revista.
 ![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRUVtOjaM10F_BBwhPVnScGaQ9APhZ7DVl3NA&s)
 
 
+
 Multimedia: Uso de diferentes medios, como imágenes, videos y texto, en una publicación.
+
 
 
 Edición: Proceso de revisión y corrección de textos o contenido.
 
 
+
 Sección: División temática de una revista (por ejemplo, cultura, tecnología, etc.).
+
 
 
 Interactividad: Capacidad de un medio digital para permitir la participación del usuario.
