@@ -12,6 +12,8 @@ Diseño: Planificación visual y estética de los elementos de una revista.
 
 
 Multimedia: Uso de diferentes medios, como imágenes, videos y texto, en una publicación.
+![multimedia](https://ravalsoluciones.com/wp-content/uploads/2023/09/periodismo-digital-ravalsoluciones.jpg?w=1024)
+
 
 
 
